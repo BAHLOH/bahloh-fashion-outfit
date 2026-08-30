@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BAHLOH FASHION OUTFIT | Fashion is Beauty</title>
+   <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #ffffff;
+            color: #0b1f3a;
+            line-height: 1.6;
+        }
+
+        /* HEADER */
+        header {
+            background: #081a33;
+            color: white;
+            padding: 15px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #d4af37;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 15px;
+        }
+
+        nav a:hover {
+            color: #d4af37;
+        }
+
+        /* HERO SECTION */
+ .hero {
+    min-height: 650px;
+    background:
+        linear-gradient(rgba(8, 26, 51, 0.70), rgba(8, 26, 51, 0.70)),
+        url("fashion 4.jpg.png");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding: 30px;
+}
+.hero-content {
+    max-width: 800px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    margin-bottom: 15px;
+    color: #d4af37;
+}
+
+.hero p {
+    font-size: 22px;
+    margin-bottom: 30px;
+}
+
+.hero .btn {
+    display: inline-block;
+    background: #d4af37;
+    color: #081a33;
+    padding: 14px 30px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.hero .btn:hover {
+    background: white;
+    color: #081a33;
+}
+        }
+
+        .hero-content {
+            max-width: 800px;
+        }
+
+        .hero h1 {
+            font-size: 55px;
+            color: #d4af37;
+            margin-bottom: 15px;
+        }
+
+        .hero h2 {
+            font-size: 30px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #d4af37;
+            color: #081a33;
+            padding: 14px 25px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            margin: 5px;
+        }
+
+        .btn:hover {
+            background: white;
+        }
+
+        /* GENERAL SECTIONS */
+        section {
+            padding: 70px 8%;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 45px;
+        }
+
+        .section-title h2 {
+            font-size: 35px;
+            color: #081a33;
+        }
+
+        .gold-line {
+            width: 80px;
+            height: 4px;
+            background: #d4af37;
+            margin: 10px auto;
+        }
+
+        /* ABOUT */
+        .about {
+            background: #f7f7f7;
+        }
+
+        .about-content {
+            display: flex;
+            gap: 40px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .about-image,
+        .about-text {
+            flex: 1;
+            min-width: 280px;
+        }
+
+       .about-image img {
+    width: 100%;
+    max-width: 400px;
+    height: 320px;
+    object-fit: contain;
+    border-radius: 10px;
+    display: block;
+    margin: auto;
+}
+        }
+
+        .about-text h3 {
+            color: #d4af37;
+            font-size: 25px;
+            margin-bottom: 15px;
+        }
+
+        /* COLLECTION */
+        .collection-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .fashion-card {
+            background: white;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+            border-radius: 10px;
+            overflow: hidden;
+            text-align: center;
+            padding-bottom: 20px;
+        }
+
+        .fashion-card img {
+    width: 100%;
+    height: 280px;
+    object-fit: contain;
+    display: block;
+}
+        }
+
+        .fashion-card h3 {
+            color: #081a33;
+            margin: 15px 0 5px;
+        }
+
+        .fashion-card p {
+            padding: 0 15px;
+        }
+
+        /* CUSTOM ORDER */
+        .custom-order {
+            background: #081a33;
+            color: white;
+            text-align: center;
+        }
+
+        .custom-order h2 {
+            color: #d4af37;
+            font-size: 35px;
+            margin-bottom: 15px;
+        }
+
+        /* WHY CHOOSE US */
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+        }
+
+        .feature {
+            text-align: center;
+            padding: 30px 20px;
+            background: #f7f7f7;
+            border-radius: 10px;
+        }
+
+        .feature h3 {
+            color: #d4af37;
+            margin-bottom: 10px;
+        }
+
+        /* TESTIMONIAL */
+        .testimonials {
+            background: #f7f7f7;
+        }
+
+        .testimonial-box {
+            max-width: 750px;
+            margin: auto;
+            background: white;
+            padding: 35px;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.10);
+            border-radius: 10px;
+        }
+
+        .testimonial-box h3 {
+            color: #d4af37;
+            margin-top: 15px;
+        }
+
+        /* CONTACT */
+        .contact {
+            text-align: center;
+        }
+
+        .contact p {
+            margin: 10px;
+        }
+
+        .contact a {
+            color: #081a33;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #081a33;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        footer span {
+            color: #d4af37;
+        }
+
+        /* MOBILE RESPONSIVENESS */
+        @media (max-width: 768px) {
+
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+           nav {
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: center;
+    gap: 6px;
+    white-space: nowrap;
+}
+
+nav a {
+    margin: 0;
+    font-size: 11px;
+}
+
+            .hero {
+                min-height: 550px;
+            }
+
+            .hero h1 {
+                font-size: 35px;
+            }
+
+            .hero h2 {
+                font-size: 23px;
+            }
+
+            .hero p {
+                font-size: 16px;
+            }
+
+            section {
+                padding: 50px 6%;
+            }
+
+            .section-title h2 {
+                font-size: 28px;
+            }
+        }
+     /* ABOUT SECTION IMPROVEMENT */
+    .about-content {
+    max-width: 1100px;
+    margin: auto;
+}
+
+.about-text {
+    padding: 20px;
+}
+
+.about-text p {
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.about-text h3 {
+    font-size: 28px;
+    margin-bottom: 18px;
+/* Mobile Responsive Design */
+
+@media (max-width: 768px) {
+
+    header {
+        padding: 15px 20px;
+        flex-direction: row;
+        gap: 10px;
+    }
+
+   nav {
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: center;
+    gap: 8px;
+    white-space: nowrap;
+}
+
+nav a {
+    margin: 0;
+    font-size: 12px;
+}
+    }
+
+    .hero {
+        min-height: 550px;
+        padding: 20px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero p {
+        font-size: 18px;
+    }
+
+    .hero .btn {
+        padding: 12px 25px;
+    }
+
+    .about {
+        flex-direction: column;
+        padding: 40px 20px;
+    }
+
+    .about img {
+        width: 100%;
+        height: auto;
+    }
+}
+/* Gallery Section */
+
+.gallery {
+    background: white;
+    padding: 70px 30px;
+}
+
+.gallery-container {
+    max-width: 1100px;
+    margin: 40px auto 0;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.gallery-item {
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 350px;
+    object-fit: contain;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.05);
+}
+}</style>
+</head>
+
+<body>
+    <!-- HEADER -->
+    <header>
+        <div class="logo">BAHLOH FASHION OUTFIT</div>
+
+        <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#collection">Collection</a>
+    <a href="#order">Order</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+</nav>
+    </header>
+
+
+    <!-- HOME -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+
+            <h1>BAHLOH FASHION OUTFIT</h1>
+
+            <h2>Fashion is Beauty</h2>
+
+            <p>
+                We create quality and stylish outfits designed to help you
+                look confident and stand out.
+            </p>
+
+            <a href="#collection" class="btn">VIEW COLLECTION</a>
+
+            <a href="https://bit.ly/38zavmP" class="btn" target="_blank">ORDER NOW</a>
+
+        </div>
+    </section>
+
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+
+        <div class="section-title">
+            <h2>About Us</h2>
+            <div class="gold-line"></div>
+        </div>
+
+        <div class="about-content">
+
+            <div class="about-image">
+                <img src="logo2.jpg" alt="BAHLOH Fashion Outfit">
+            </div>
+
+            <div class="about-text">
+
+                <h3>Fashion is Beauty</h3>
+
+                <p>
+                    BAHLOH FASHION OUTFIT is committed to creating quality,
+                    stylish, and well-fitted outfits for individuals who love
+                    fashion and confidence.
+                </p>
+
+                <br>
+
+                <p>
+                    We create different fashion styles, including native wear,
+                    senator wear, shirts, trousers, and custom-made outfits.
+                    Our goal is to bring your fashion ideas to life with
+                    creativity, quality, and attention to detail.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- COLLECTION -->
+    <section id="collection">
+
+        <div class="section-title">
+            <h2>Our Collection</h2>
+            <div class="gold-line"></div>
+            <p>Explore some of our beautiful fashion designs.</p>
+        </div>
+
+        <div class="collection-grid">
+
+            <div class="fashion-card">
+                <img src="hero.jpg.png"
+                <p>Beautifully designed outfits for different occasions.</p>
+            </div>
+            <div class="fashion-card">
+    <img src="men's fashion.png" alt="Men's Fashion">
+    <p>Modern and stylish outfits designed for confidence and comfort.</p>
+</div>
+
+            <div class="fashion-card">
+                <div class="fashion-card">
+    <img src="senator.jpg.jpg" alt="Senator Wear">
+    <p>Stylish and well-crafted senator wear designed for confidence and special occasions.</p>
+</div>
+                <p>Modern and stylish fashion designed for confidence.</p>
+            </div>
+
+            <div class="fashion-card">
+                <img src="fashion 4.jpg.png"
+                <p>Your fashion idea can become your perfect outfit.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CUSTOM ORDER -->
+    <section class="custom-order" id="order">
+
+        <h2>Custom Orders</h2>
+
+        <p>
+            Have a particular style in mind? Send us your preferred design
+            and let us create an outfit specially for you.
+        </p>
+
+        <br>
+
+        <a href="https://bit.ly/38zavmP" class="btn" target="_blank">PLACE YOUR ORDER</a>
+
+    </section>
+
+
+    <!-- WHY CHOOSE US -->
+    <section>
+
+        <div class="section-title">
+            <h2>Why Choose Us?</h2>
+            <div class="gold-line"></div>
+        </div>
+
+        <div class="features">
+
+            <div class="feature">
+                <h3>Quality</h3>
+                <p>
+                    We focus on creating well-made outfits with attention
+                    to important details.
+                </p>
+            </div>
+
+            <div class="feature">
+                <h3>Creative Designs</h3>
+                <p>
+                    We create attractive and modern fashion styles for
+                    different occasions.
+                </p>
+            </div>
+
+            <div class="feature">
+                <h3>Custom Made</h3>
+                <p>
+                    We can create outfits based on your preferred style
+                    and measurements.
+                </p>
+            </div>
+
+            <div class="feature">
+                <h3>Customer Satisfaction</h3>
+                <p>
+                    Your satisfaction and confidence are important to us.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- TESTIMONIAL -->
+    <section class="testimonials">
+
+        <div class="section-title">
+            <h2>What Our Customers Say</h2>
+            <div class="gold-line"></div>
+        </div>
+
+        <div class="testimonial-box">
+
+            <p>
+                "BAHLOH FASHION OUTFIT gave me exactly the style I wanted.
+                The outfit fitted perfectly and looked beautiful."
+            </p>
+
+            <h3>— Happy Customer</h3>
+
+        </div>
+
+    </section>
+
+    <!-- GALLERY -->
+<section class="gallery" id="gallery">
+
+    <div class="section-title">
+        <h2>Our Fashion Gallery</h2>
+        <div class="gold-line"></div>
+    </div>
+
+    <div class="gallery-container">
+
+        <div class="gallery-item">
+            <img src="blue.png" alt="BAHLOH FASHION OUTFIT">
+        </div>
+
+        <div class="gallery-item">
+            <img src="green.png" alt="BAHLOH FASHION OUTFIT">
+        </div>
+
+        <div class="gallery-item">
+            <img src="pink.jpg" alt="BAHLOH FASHION OUTFIT">
+        </div>
+
+        <div class="gallery-item">
+            <img src="white.jpg" alt="BAHLOH FASHION OUTFIT">
+        </div>
+
+    </div>
+
+</section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+
+        <div class="section-title">
+            <h2>Contact Us</h2>
+            <div class="gold-line"></div>
+        </div>
+
+        <p><strong>BAHLOH FASHION OUTFIT</strong></p>
+
+        <p>Fashion is Beauty</p>
+
+        <p>
+            <p>
+    Phone:
+    <a href="tel:+2348105180219">08105180219</a>
+</p>
+            <p>
+    WhatsApp:
+    <a href="https://bit.ly/38zavmP" target="_blank">Chat with us on WhatsApp</a>
+</p>
+        </p>
+
+        <p>
+            Instagram:
+            <a href="#">@bahlohfashionoutfit</a>
+        </p>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>
+            &copy; 2026 <span>BAHLOH FASHION OUTFIT</span>.
+            All Rights Reserved.
+        </p>
+
+        <p>Fashion is Beauty</p>
+
+    </footer>
+
+</body>
+</html>
